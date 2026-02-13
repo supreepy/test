@@ -1,0 +1,1 @@
+print('Hello!')#displays content in the terminal
